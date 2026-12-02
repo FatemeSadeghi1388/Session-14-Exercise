@@ -1,46 +1,19 @@
 ﻿//Hesab kardan dastmozd kargar
 Console.Clear();
-Console.Write("Please enter your salary: ");
-try
+Console.Write("Ms. Bahadori, please enter your age: ");
+var number1 = Convert.ToInt32(Console.ReadLine());
+Console.Write("Ms. Sadeghi, please enter your age: ");
+var number2 = Convert.ToInt32(Console.ReadLine());
+Console.Write("Mr. Gohari, please enter your age: ");
+var number3 = Convert.ToInt32(Console.ReadLine());
+var max = number1;
+if (max < number2)
 {
-    var salary = Convert.ToInt32(Console.ReadLine());
-    if (salary <= 100)
-    {
-        Console.WriteLine("Your salary is low; you do not need to pay tax!");
-    }
-    if (salary > 100 && salary <= 200)
-    {
-        Console.WriteLine("Your earnings are over $100 but less than $200;you must pay 5% tax!");
-        var tax = Convert.ToDouble(salary * 0.05);
-        var wages = salary - tax;
-        Console.Write($"Your wages: {wages}");
-    }
-    if (salary > 200)
-    {
-        Console.WriteLine("Your earnings are over $200; you must pay 9% tax!");
-        var tax2 = Convert.ToDouble(salary * 0.09);
-        var wages2 = salary - tax2;
-        Console.Write($"Your wages: {wages2}");
-    }
+    Console.WriteLine("Ms. Sadeghi is older than Ms. Bahadori!");
+    var max2 = number2;
 }
-catch (FormatException)
+if (max < number3)
 {
-    Console.WriteLine("Please enter it as a number!!");
-}
-catch (OverflowException)
-{
-    Console.WriteLine("Please enter it as a number!!");
-}
-catch (IOException)
-{
-    Console.WriteLine("Please enter it as a number!!");
-}
-catch (OutOfMemoryException)
-{
-    Console.WriteLine("Please enter it as a number!!");
-
-}
-catch (ArgumentOutOfRangeException)
-{
-    Console.WriteLine("Please enter it as a number!!");
+    Console.WriteLine("Mr. Gohari is older than Ms. Sadeghi!");
+    var max3 =number3; 
 }
